@@ -4,18 +4,19 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - missionary.jpg
-  - john_tamara.jpg
-  - tamara_fam.jpg
-  - surf.jpg
-  - john_lora.jpg
-  - lora_fam.jpg
-  - lora_fam2.jpg
-  - pj_party.jpg
-  - trent_family.png
-  - claire.jpg
-  - grandkids.jpg
-  - farm.jpg
+  - Pumpkin.jpg
+  - Cherry.jpg
+  - Tower.jpg
+  - Cart.jpg
+  - Me.jpg
+  - Car.jpg
+  - deer.jpg
+  - Lobster.jpg
+  - bunny.jpg
+  - mom.jpg
+  - Disney.jpg
+  - Costume.jpg
+ 
 ---
 
 <!-- markdownlint-disable MD033 -->
@@ -41,9 +42,8 @@ Flags are made using Wikipedia images
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
         {"flag": "0/01/Flag_of_California.svg", "greeting": "Hey", "description": "California - forever"},
-        {"flag": "b/b9/Flag_of_Oregon.svg", "greeting": "Hi", "description": "Oregon - 9 years"},
-        {"flag": "b/be/Flag_of_England.svg", "greeting": "Alright mate", "description": "England - 2 years"},
-        {"flag": "e/ef/Flag_of_Hawaii.svg", "greeting": "Aloha", "description": "Hawaii - 2 years"},
+        {"flag": "/f/f7/Flag_of_Texas.svg", "greeting": "howdy", "description": "texas - 2 years"},
+       
     ];
 
     // 3a. The OCS card grid adjusts its columns to the available space.
@@ -81,23 +81,30 @@ Flags are made using Wikipedia images
 
 Here is what I did at those places
 
-- 🏫 Lots of Elementary Schools in Tucson, LA, Honolulu, and Glendale (CA)
-- 🏫 Middle and High School in Glendale (CA), Hoover High graduated '77
-- 🎓 Glendale CA Community College, UCLA Extension, LA Wilshire Computer Tech School '77 to '79
-- ⛪ England, London Missionary for Church of Jesus Christ of Latter-day Saints '79 to '81
-- 💼 Culver City, Glendale CA founder at Ashton-Tate, original PC's dBase 2 and 3 '82 to '87
-- 🎓 Eugene Oregon Undergraduate CompSci Degree at University of Oregon (Go Ducks!) '89 to '91
-- 💼 Eugene Oregon, founder and owner @ Microniche `88, Point Control CAD CAM developer '91 to '96
-- 🏢 San Diego CA Qualcomm, Satellite Comm and 1st Mobile OS (BREW) '96 to '19
-- 👨‍🏫 San Diego CA Teacher of Computer Science @ Del Norte High School San Diego '19 to present
+- I was born in texas at a younge age and came to california
+- I went to oak valley middle school 
+- 🏫 Del norte im a junior
+
+
+### What I watch in my free time
+- In  my free time I watch anime here are my favorites 
+- Bleach: Watched it maybe 2 years ago its one of my favorites because of the storyline 
+- Blue lock: its about soccer and a persons goal to strive to the top its one of my favorites because its pretty new and there isnt that many animes like it
+- Jjba: A clasic this is in multiple parts following diffrent people this is my all time favorite because of the artstyle and the action that goes on in it.
 
 ### Culture, Family, and Fun
 
-Everything for me, as for many others, revolves around family and faith.
+I love my family I enjoy card games, sports, and board games.
 
-- My mother told me that I was Danish, English. and Irish, here is my researched [family tree]({{site.baseurl}}/images/about/familytree.png)
-- My family is pretty big as I have been married twice, my 1st wife passed away.  We have had 5 kids, 4 adopted by me, 1 biological.  Plus, there are three grandkids.  My name to my grandkids is Abuilito.
-- The gallery of pics has some of my family, fun, culture and faith memories.
+- I am Irish and italian 
+- My dads side is the italian my last name is diloreto so thats where i got it from
+- my moms side is the Irish thats the reason my beard if you look at it up close is red
+- for fun I play videogames, volleyball, basketball, and soccer with my friends
+- I like open world type videogames or turn based games like dnd
+- when I grow up I want to follow my dads footsteps and become a computer engineer 
+- I got a honda civic touring once i got my license and i love it!
+
+
 
 <comment>
 Gallery of Pics
