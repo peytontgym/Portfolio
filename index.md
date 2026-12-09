@@ -99,6 +99,9 @@ Hi! My name is [Your Full Name]
     <a href="{{site.baseurl}}/gamify" class="ocs__btn alert-red fill">
         Gamify
     </a>
+    <a href="{{site.baseurl}}/Christmas%20Clicker.html" class="ocs__btn alert-green fill">
+        🎄 Christmas Clicker
+    </a>
 </div>
 
 <br>
