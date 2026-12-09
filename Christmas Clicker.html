@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Christmas Clicker</title>
+  <meta name="claude:search" content="A Christmas-themed clicker game. Click a big present to earn presents, then spend them on elves, reindeer and Santa to earn more per click and per second. Dark green festive page with falling snowflakes. An idle or incremental game like Cookie Clicker.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      background: #0b3d2e;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      overflow: hidden;
+    }
+    h1 { color: #ff4d4d; }
+    #gift {
+      font-size: 120px;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.1s;
+    }
+    #gift:active { transform: scale(0.9); }
+    button {
+      background: #c0392b;
+      color: white;
+      border: 2px solid gold;
+      border-radius: 10px;
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:disabled { background: gray; cursor: not-allowed; }
+    .snow {
+      position: fixed;
+      top: -20px;
+      color: white;
+      pointer-events: none;
+      animation: fall linear forwards;
+    }
+    @keyframes fall {
+      to { transform: translateY(110vh); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎄 Christmas Clicker 🎄</h1>
+  <h2>Presents: <span id="score">0</span></h2>
+  <p>Per click: <span id="perClick">1</span> | Per second: <span id="perSecond">0</span></p>
+
+  <div id="gift">🎁</div>
+
+  <h3>Shop</h3>
+  <button id="elfBtn">🧝 Buy Elf (+1 per click) - Cost: <span id="elfCost">10</span></button>
+  <br>
+  <button id="reindeerBtn">🦌 Buy Reindeer (+1 per second) - Cost: <span id="reindeerCost">25</span></button>
+  <br>
+  <button id="santaBtn">🎅 Buy Santa (+10 per second) - Cost: <span id="santaCost">200</span></button>
+
+  <script>
+    // ----- Game variables -----
+    let score = 0;
+    let perClick = 1;
+    let perSecond = 0;
+
+    let elfCost = 10;
+    let reindeerCost = 25;
+    let santaCost = 200;
+
+    // ----- Update everything on the screen -----
+    function updateScreen() {
+      document.getElementById("score").textContent = score;
+      document.getElementById("perClick").textContent = perClick;
+      document.getElementById("perSecond").textContent = perSecond;
+
+      document.getElementById("elfCost").textContent = elfCost;
+      document.getElementById("reindeerCost").textContent = reindeerCost;
+      document.getElementById("santaCost").textContent = santaCost;
+
+      // Grey out buttons you can't afford
+      document.getElementById("elfBtn").disabled = score < elfCost;
+      document.getElementById("reindeerBtn").disabled = score < reindeerCost;
+      document.getElementById("santaBtn").disabled = score < santaCost;
+    }
+
+    // ----- Click the present -----
+    document.getElementById("gift").addEventListener("click", function () {
+      score = score + perClick;
+      makeSnowflake();
+      updateScreen();
+    });
+
+    // ----- Shop buttons -----
+    document.getElementById("elfBtn").addEventListener("click", function () {
+      if (score >= elfCost) {
+        score = score - elfCost;
+        perClick = perClick + 1;
+        elfCost = Math.round(elfCost * 1.5); // price goes up
+        updateScreen();
+      }
+    });
+
+    document.getElementById("reindeerBtn").addEventListener("click", function () {
+      if (score >= reindeerCost) {
+        score = score - reindeerCost;
+        perSecond = perSecond + 1;
+        reindeerCost = Math.round(reindeerCost * 1.5);
+        updateScreen();
+      }
+    });
+
+    document.getElementById("santaBtn").addEventListener("click", function () {
+      if (score >= santaCost) {
+        score = score - santaCost;
+        perSecond = perSecond + 10;
+        santaCost = Math.round(santaCost * 1.5);
+        updateScreen();
+      }
+    });
+
+    // ----- Add presents every second -----
+    setInterval(function () {
+      score = score + perSecond;
+      updateScreen();
+    }, 1000);
+
+    // ----- Falling snowflake effect -----
+    function makeSnowflake() {
+      const flake = document.createElement("div");
+      flake.className = "snow";
+      flake.textContent = "❄";
+      flake.style.left = Math.random() * window.innerWidth + "px";
+      flake.style.fontSize = (10 + Math.random() * 20) + "px";
+      flake.style.animationDuration = (2 + Math.random() * 3) + "s";
+      document.body.appendChild(flake);
+
+      // Remove it after it falls
+      setTimeout(function () {
+        flake.remove();
+      }, 5000);
+    }
+
+    // Light snow in the background all the time
+    setInterval(makeSnowflake, 300);
+
+    updateScreen();
+  </script>
+
+</body>
+</html>
